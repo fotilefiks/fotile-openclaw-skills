@@ -11,6 +11,11 @@ description: >-
   FOTILE AI key, which the user obtains once from the FOTILE mini-program; if
   no key is configured yet, guide them through getting one (see "Startup
   playbook").
+version: 0.2.0
+display_name: "方太智能厨电控制"
+display_name_en: "FOTILE Cloud Control"
+description_zh: "用自然语言查询和控制自己的方太智能厨电：查看油烟机、灶蒸烤箱、洗碗机、冰箱、净水机等设备的状态与在线情况，或开关设备、调节档位、模式、温度、时长；需先在方太知味小程序领取个人 AI Key。"
+description_en: "Query and control your own FOTILE smart kitchen appliances in natural language: check status and online state of range hoods, ovens, dishwashers, refrigerators and water purifiers, or switch them on and off and set fan speed, mode, temperature and duration. Requires a personal FOTILE AI Key from the FOTILE mini-program."
 metadata:
   openclaw:
     version: "0.2.0"
